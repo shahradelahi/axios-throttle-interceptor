@@ -53,5 +53,5 @@
   "peerDependencies": {
     "axios": ">=1.0.0"
   },
-  "packageManager": "pnpm@10.23.0+sha512.21c4e5698002ade97e4efe8b8b4a89a8de3c85a37919f957e7a0f30f38fbc5bbdd05980ffe29179b2fb6e6e691242e098d945d1601772cad0fef5fb6411e2a4b"
+  "packageManager": "pnpm@10.34.11+sha512.bc4e8c2463d446173e639aec3a8182c91c420c54f168438c6b5f1547067a60a62ce7e120965f3c4d2c0d642864b6c883a73eb2cfb3bd6fe69abe2da83606866c"
 }
